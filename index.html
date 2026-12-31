@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>소리를 끄면 근육도 달라질까</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>소리를 끄면 근육도 달라질까</h1><p id="say"></p></header>
+<div id="hero">
+  <div id="face"><svg viewBox="0 0 420 520" aria-hidden="true"><path d="M150 372C152 420 146 452 96 470C62 482 34 496 20 520H400C386 496 358 482 324 470C274 452 268 420 270 372Z" fill="#e8b48f"/><path d="M210 22C120 22 78 84 78 176C78 214 82 256 96 300C112 352 160 404 210 404C260 404 308 352 324 300C338 256 342 214 342 176C342 84 300 22 210 22Z" fill="#f3c6a3"/><path d="M78 190C58 180 50 206 58 236C64 260 76 268 88 262M342 190C362 180 370 206 362 236C356 260 344 268 332 262" fill="#eebb96"/><path d="M72 170C64 70 130 6 212 8C300 10 356 72 348 170C336 128 322 104 296 92C232 108 152 104 122 90C98 104 84 132 72 170Z" fill="#3a2a24"/><g fill="none" stroke="#8a5238" stroke-width="5" stroke-linecap="round"><path d="M134 172C146 164 164 164 176 172M244 172C256 164 274 164 286 172"/><path d="M208 188C204 214 196 232 198 242C204 250 216 250 222 244"/><path d="M196 440C202 452 218 452 224 440" stroke-width="4" opacity=".6"/></g><g fill="#2c1c18"><circle cx="156" cy="194" r="7"/><circle cx="264" cy="194" r="7"/></g><path id="lip" d="M166 302C184 292 200 296 210 300C220 296 236 292 254 302C240 324 180 324 166 302Z" fill="#b8514a"/></svg><div id="spots"></div></div>
+  <div id="panel"><div class="row" id="ss" role="group" aria-label="문장"></div><p id="sent" lang="en"></p><canvas id="cv" role="img" aria-label="전극마다 소리 낼 때(위)와 소리 없을 때(아래)의 신호"></canvas><div class="row"><button type="button" id="play">목소리와 함께 재생</button><button type="button" id="warp" aria-pressed="true">시간 맞추기</button><span class="lg"><i class="v"></i>소리 낼 때</span><span class="lg"><i class="s"></i>입만 움직일 때</span></div></div>
+</div>
+<main>
+  <section><h2>전극마다 신호가 줄어든 정도</h2><div id="db"></div><p id="dbt"></p></section>
+  <section><h2>AI는 소리 없는 말을 읽을 수 있나</h2><div id="reads"></div><p id="rt"></p></section>
+</main>
+<section id="curve"><div><h2>소리 없는 문장을 더 배우면</h2><div id="ln"></div></div><div><p id="ct"></p><div class="scroll"><table id="tb"></table></div></div></section>
+<section id="more"><div><h2>짐작과 결과</h2><ul id="guess"></ul></div><div><h2>얼마나 믿을 수 있나요</h2><p>한 사람이 영어로 말한 자료입니다. 다른 사람, 다른 말에서도 같은지는 모릅니다.</p><p>목의 신호가 크게 준 것에는 근육 말고 다른 까닭이 섞였을 수 있습니다. 소리를 내면 성대의 떨림이 전극을 흔들어 신호에 섞일 수 있기 때문입니다.</p><p>음소 오류율은 읽어 낸 소리의 줄이 정답과 얼마나 다른지를 나타냅니다. 0%면 완벽합니다. 낱말의 뜻이나 문맥은 쓰지 않았습니다. 시험한 100문장은 소리 낸 쪽으로도 소리 없는 쪽으로도 배우지 않았습니다.</p></div></section>
+<footer><p>자료: Gaddy와 Klein, <a href="https://zenodo.org/records/4064409">Silent Speech EMG</a> (2020, <a href="https://creativecommons.org/licenses/by/4.0/deed.ko">CC BY 4.0</a>), <a href="https://aclanthology.org/2020.emnlp-main.445">Digital Voicing of Silent Speech</a>. 신호의 크기를 구간마다 재어 다시 그렸고, 목소리는 네 문장을 MP3로 바꾸었습니다. 음소는 CMU 발음 사전을 따랐습니다. 이 페이지는 자료를 만든 연구팀과 관계가 없습니다.</p></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
